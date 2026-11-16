@@ -4,8 +4,6 @@ Progress tracker and notes for my learn-and-build path, based on the *AI + GIS I
 
 **Scope:** Phases 0, 1, 2, 4 and 5
 
-> How to use: work top to bottom. Each phase has learning objectives and one checkpoint project. Tick the box when the checkpoint works and I can demo it. Give my mentor a 5-minute demo and walkthrough after each checkpoint.
-
 ## Progress
 
 | Phase | Topic | Status |
